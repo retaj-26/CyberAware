@@ -42,7 +42,7 @@ const String html = R"rawliteral(
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
-  background: #0b0f14; /* رمادي غامق جداً */
+  background: #0b0f14;
   color: white;
   display: flex;
   justify-content: center;
@@ -51,7 +51,6 @@ body {
   padding: 20px;
 }
 
-/* بطاقة بسيطة */
 .card {
   width: 100%;
   max-width: 380px;
@@ -107,7 +106,6 @@ button:active {
   transform: scale(0.98);
 }
 
-/* نص صغير تحت */
 .footer {
   margin-top: 12px;
   font-size: 12px;
